@@ -1,0 +1,19 @@
+<html>
+    <HEAD>
+        <title> Js error message</title>
+    </HEAD>
+    <body>
+        <h2>The Javascript Error handling</h2>
+        <p>This shows how Error handling works.</p>
+        <p id="result"></p>
+        <script>
+            product = (a,b) => a*b
+            try  {
+                document.getElementById("result").innerHTML = b;
+            }
+            catch(err)  {
+                document.getElementById("result").innerHTML = err.mesage;
+            }
+        </script>
+    </body>
+</html>

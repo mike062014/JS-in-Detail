@@ -1,0 +1,20 @@
+<html>
+    <head>
+        <titlE>
+            JS search method
+        </titlE>
+    </head>
+    <body>
+        <h2>Javascript Search methods</h2>
+        <p>Search a string for "doing" and display the postion of the match and replace the word "How are" to "how are you"</p>
+        <p id="search_result"></p>
+        <p id="replace_result"></p>
+        <script>
+            var str = "Hai hello how are doing for today";
+            var search_postion = str.search("doing")
+            var replace = str.replace("how are" ,"how are you");
+            document.getElementById("search_result").innerHTML = search_postion
+            document.getElementById("replace_result").innerHTML = replace
+        </script>
+    </body>
+</html>
